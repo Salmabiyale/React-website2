@@ -1,0 +1,10 @@
+.notfound__container{
+    text-align: center;
+    padding-top:2rem;
+}
+
+.notfound__container .btn{
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    display:inline-block;
+}
